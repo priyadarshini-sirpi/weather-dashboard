@@ -1,0 +1,75 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #93c5fd, #e0f2fe);
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card {
+  width: 380px;
+  padding: 28px;
+  border-radius: 20px;
+  background: white;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 20px;
+  color: #1e3a8a;
+}
+
+.search-box {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+input {
+  flex: 1;
+  padding: 12px;
+  border: 1px solid #bfdbfe;
+  border-radius: 10px;
+  outline: none;
+}
+
+button {
+  padding: 12px 14px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+.weather {
+  margin-top: 20px;
+  padding: 18px;
+  border-radius: 16px;
+  background: #eff6ff;
+}
+
+.weather p {
+  font-size: 18px;
+}
+
+.spinner {
+  margin-top: 20px;
+  font-weight: bold;
+  color: #2563eb;
+}
+
+.error {
+  color: red;
+  font-weight: bold;
+}
